@@ -10,3 +10,21 @@
 .abc {
     background-color: yellow;
 }
+.sowji{
+    background-color: green;
+    color: violet;
+    padding: 0% 10px;
+    border: olive;
+}
+.sowji2{
+    background-color: blue;
+    color: yellow;
+    padding-left: 0% 10px;
+    border: orchid;
+}   
+.loginsowji{
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border: powderblue;
+}
